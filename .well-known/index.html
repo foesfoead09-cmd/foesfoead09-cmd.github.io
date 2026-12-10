@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hola – الإسبانية بالدارجة</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0e6a6a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Noto+Sans+Arabic:wght@600;800&display=swap">
+<style>
+:root{--bg:#f2f6f5;--card:#fff;--ink:#14272b;--mute:#5d6f72;--teal:#0e6a6a;--on:#fff;--gold:#f1b434;--ok:#1d8a4e;--bad:#c0392b;--line:#d5e0df;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b1d;--card:#182a2d;--ink:#e9f2f1;--mute:#9bb0b2;--teal:#4fc3bd;--on:#08201f;--gold:#f1b434;--ok:#52c27f;--bad:#ef7b6e;--line:#2a4245}}
+:root[data-theme="dark"]{--bg:#0f1b1d;--card:#182a2d;--ink:#e9f2f1;--mute:#9bb0b2;--teal:#4fc3bd;--on:#08201f;--ok:#52c27f;--bad:#ef7b6e;--line:#2a4245}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;min-height:100vh}
+main{max-width:480px;margin:0 auto;padding:16px 18px 32px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.tag{font-size:14px;color:var(--mute)}
+h1{font-size:22px;margin:0 0 4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 20px;text-align:center}
+.es{font-size:30px;font-weight:900;direction:ltr;line-height:1.25;margin:0}
+.pr{direction:ltr;color:var(--teal);font-size:18px;margin:8px 0 0}
+.ar{font-size:22px;margin:18px 0 0;padding-top:16px;border-top:1px dashed var(--line)}
+.say{margin-top:18px;border:2px solid var(--teal);background:none;color:var(--teal);border-radius:999px;font:700 16px Cairo,sans-serif;padding:8px 20px;cursor:pointer}
+.btn{display:block;width:100%;margin-top:20px;padding:14px;border:0;border-radius:14px;background:var(--teal);color:var(--on);font:700 18px Cairo,sans-serif;cursor:pointer}
+.btn[disabled]{opacity:.35}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opt{display:block;width:100%;margin-top:10px;padding:14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:700 18px Cairo,sans-serif;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--card))}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--card))}
+.fb{min-height:28px;margin-top:14px;font-weight:700;text-align:center}
+.big{font-size:56px;margin:0}
+.note{color:var(--mute);font-size:14px;margin-top:16px;text-align:center}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.pairs .opt{margin:0 0 10px;font-size:17px}.opt.sel{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}.opt[disabled]{opacity:.75}.btn.alt{background:none;border:2px solid var(--teal);color:var(--teal)}
+.mode{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1;cursor:pointer}
+:root{--mute:#3f5356}
+body,.btn,.opt,.say,.mode{font-family:"Noto Sans Arabic",Cairo,system-ui,sans-serif}
+body{font-weight:600;line-height:1.6}
+h1,.es,.btn,.opt,.say{font-weight:800}
+.ar{font-weight:800;font-size:24px}
+.tag,.note,.fb{font-weight:600}
+.pairs{grid-template-rows:repeat(4,auto);grid-auto-flow:column}
+#ca,#cb{display:contents}
+.pairs .opt{margin:0;height:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:800 15px "Noto Sans Arabic",Cairo,sans-serif;cursor:pointer}
+.chip.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.q{width:100%;padding:12px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:600 16px "Noto Sans Arabic",Cairo,sans-serif;margin-bottom:12px}
+.row{display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px}
+.row .em{font-size:30px}.row .wd{flex:1}.row .es2{text-align:left;font-weight:800;font-size:18px}
+.abc{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:14px 0}
+.tile{direction:ltr;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 0;font:800 20px "Noto Sans Arabic",Cairo,sans-serif;cursor:pointer}
+.tile.on{border-color:var(--gold);background:var(--gold);color:#14272b}
+.abc{direction:ltr;margin:10px 0;gap:6px}.tile{padding:7px 0;font-size:18px}
+.cc{direction:ltr;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px 14px;padding:12px}
+.lt{font-size:52px;font-weight:900;line-height:1}
+.mid{display:flex;flex-direction:column;align-items:center;flex:1;min-width:130px}
+.em2{font-size:36px;line-height:1.2}.mid b{font-size:22px}.mid i{font-style:normal;color:var(--teal);font-size:15px}
+.bt{display:flex;gap:8px;width:100%;justify-content:center}.bt .say{margin-top:0;font-size:14px;padding:6px 12px}
+html,body{height:100%;overflow:hidden}body{min-height:0}
+main{height:100%;display:flex;flex-direction:column;padding:10px 14px 12px}
+.top{margin-bottom:10px;flex:none}
+#v{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column}
+#v>*{flex:none}
+h1{font-size:19px;margin:0 0 2px}.tag{margin:0 0 6px;font-size:13px}
+.card{padding:14px 12px}.es{font-size:clamp(22px,4.2vh,30px)}.pr{font-size:16px;margin-top:4px}
+.ar{margin-top:10px;padding-top:10px;font-size:20px}.big{font-size:clamp(34px,6.5vh,52px);line-height:1.1}
+.say{margin-top:10px;padding:6px 16px;font-size:15px}.bt .say{margin-top:0}
+.btn{margin-top:10px;padding:11px;font-size:17px}.opt{margin-top:8px;padding:10px;font-size:17px}
+.fb{min-height:22px;margin-top:8px}.note{margin-top:8px}
+.chips{flex-wrap:nowrap;overflow-x:auto;margin:6px 0;padding-bottom:4px}.chip{flex:none;white-space:nowrap}
+.q{margin-bottom:8px;padding:9px}
+#v>#lst{flex:1 1 0;min-height:0;overflow-y:auto}
+#v>.pairs{flex:1 1 0;min-height:0;grid-template-rows:repeat(4,minmax(0,1fr));margin-top:6px;gap:8px}
+.pairs .opt{padding:2px;font-size:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1;margin:0}
+.pairs .opt span{font-size:24px!important}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><div class="bar"><i id="p"></i></div><span class="tag" id="t"></span><button class="mode" id="m" type="button"></button><button class="mode" id="sd" type="button" aria-label="سد الصوت">🔊</button><button class="mode" id="lb" type="button" aria-label="كلماتي">📚</button><button class="mode" id="ab" type="button" aria-label="الحروف">🔤</button></div>
+<div id="v"></div>
+</main>
+<script>
+var L=[
+{es:"Me duele aquí.",pr:"me dwele akí",ar:"كيضرني هنا."},
+{es:"Quiero pedir una cita.",pr:"kyero pedir una thita",ar:"باغي ناخد موعد."},
+{es:"Tengo fiebre.",pr:"tengo fyebre",ar:"عندي السخانة."},
+{es:"¿Es grave, doctor?",pr:"es grabe, doktor",ar:"واش خطير، a دكتور؟"},
+{es:"¿Cuántas veces al día?",pr:"kwantas bethes al dia",ar:"شحال من مرة فالنهار؟"}];
+L[3].ar="واش خطير، آ دكتور؟";
+var Q=[
+{es:"Tengo fiebre.",o:["كيضرني راسي","عندي السخانة","باغي موعد"],a:1},
+{es:"Quiero pedir una cita.",o:["باغي ناخد موعد","شحال من مرة؟","كيضرني هنا"],a:0},
+{es:"Me duele aquí.",o:["واش خطير؟","عندي السخانة","كيضرني هنا"],a:2}];
+var i=0,q=0,score=0,mode="learn",v=document.getElementById("v"),p=document.getElementById("p"),t=document.getElementById("t");
+var muted=false;
+function tts(){return window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.TextToSpeech}
+function speak(s){if(muted)return;var T=tts();
+ if(T){T.stop().catch(function(){}).then(function(){return T.speak({text:s,lang:"es-ES",rate:.8})}).catch(function(){});return}
+ try{var u=new SpeechSynthesisUtterance(s);u.lang="es-ES";u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function hush(){var T=tts();if(T){T.stop().catch(function(){});return}try{speechSynthesis.cancel()}catch(e){}}
+var S={};try{S=JSON.parse(localStorage.getItem("maak"))||{}}catch(e){}
+if(!S.best)S.best={};
+function save(){S.cur=cur;S.i=i;S.muted=muted;S.theme=document.documentElement.dataset.theme||"";try{localStorage.setItem("maak",JSON.stringify(S))}catch(e){}}
+function prog(n,d){p.style.width=(n/d*100)+"%"}
+function learn(){
+ save();
+ var c=L[i];t.textContent=(i+1)+" / "+L.length;prog(i,L.length+Q.length);
+ v.innerHTML='<h1>'+ln+'</h1><p class="tag">تعلم الجملة وسمع النطق</p><div class="card"><p class="big">'+IC[i]+'</p><p class="es">'+c.es+'</p><p class="pr">'+c.pr+'</p><p class="ar">'+c.ar+'</p><button class="say" id="s">🔊 سمع</button></div><button class="btn" id="n">'+(i<L.length-1?"الجملة الجاية":"بدا الاختبار")+'</button>';
+ document.getElementById("s").onclick=function(){speak(c.es)};
+ document.getElementById("n").onclick=function(){if(i<L.length-1){i++;learn()}else{quiz()}};
+ if(i===0){v.insertAdjacentHTML("beforeend",'<button class="btn alt" id="g">🎮 لعبة النهار</button>');document.getElementById("g").onclick=game;}{var ls=document.createElement("div");ls.className="chips";LS.forEach(function(x,k){var b=document.createElement("button");b.className="chip"+(k===cur?" on":"");b.textContent=x.n;b.onclick=function(){cur=k;L=x.L;Q=x.Q;IC=x.I;ln=x.n;i=0;q=0;score=0;learn()};ls.appendChild(b)});v.insertBefore(ls,v.firstChild)}
+}
+function quiz(){
+ if(q===0)score=0;
+ var c=Q[q];t.textContent="اختبار "+(q+1)+" / "+Q.length;prog(L.length+q,L.length+Q.length);
+ v.innerHTML='<h1>شنو معناها؟</h1><div class="card"><p class="es">'+c.es+'</p><button class="say" id="s">🔊 سمع</button></div><div id="o"></div><div class="fb" id="f"></div><button class="btn" id="n" disabled>'+(q<Q.length-1?"السؤال الجاي":"شوف النتيجة")+'</button>';
+ document.getElementById("s").onclick=function(){speak(c.es)};
+ var box=document.getElementById("o"),done=false;
+ c.o.forEach(function(txt,k){var b=document.createElement("button");b.className="opt";b.textContent=txt;
+  b.onclick=function(){if(done)return;done=true;var f=document.getElementById("f");
+   if(k===c.a){b.classList.add("ok");score++;f.textContent="✅ مزيان!"}else{b.classList.add("bad");box.children[c.a].classList.add("ok");f.textContent="❌ الجواب الصحيح بالأخضر"}
+   document.getElementById("n").disabled=false};box.appendChild(b)});
+ document.getElementById("n").onclick=function(){if(q<Q.length-1){q++;quiz()}else{end()}};
+}
+function end(){
+ t.textContent="";prog(1,1);
+ S.best[cur]=Math.max(S.best[cur]||0,score);i=0;save();
+ v.innerHTML='<div class="card"><p class="big">'+(score===Q.length?"🎉":"👏")+'</p><h1>'+score+' من '+Q.length+'</h1><p class="tag">أحسن نتيجة: '+S.best[cur]+' من '+Q.length+'</p><p>درس "'+ln+'" تكمل. دابا تقدر تقول: <span dir="ltr" style="font-weight:900">'+LS[cur].tip+'</span></p></div><button class="btn" id="r">عاود الدرس</button><button class="btn alt" id="g">🎮 لعبة النهار</button>';
+ document.getElementById("r").onclick=function(){i=0;q=0;score=0;learn()};
+ document.getElementById("g").onclick=game;
+ q=0;
+}
+var E={agua:"💧",pan:"🍞",leche:"🥛",casa:"🏠",calle:"🛣️",trabajo:"💼",médico:"🧑‍⚕️",dinero:"💶",amigo:"🤝",ahora:"⏰",mañana:"🌅",gracias:"🙏"};
+var IC=["🤕","📅","🌡️","⚠️","💊"];
+var W=[["agua","ما"],["pan","خبز"],["leche","حليب"],["casa","دار"],["calle","زنقة"],["trabajo","خدمة"],["médico","طبيب"],["dinero","فلوس"],["amigo","صاحب"],["ahora","دابا"],["mañana","غدا"],["gracias","شكرا"]];
+W[0][1]="الما";
+var N=[["café","قهوة","☕"],["té","أتاي","🍵"],["huevo","بيضة","🥚"],["arroz","روز","🍚"],["carne","لحم","🥩"],["pollo","دجاج","🍗"],["fruta","فاكية","🍎"],["verdura","خضرة","🥕"],["comida","ماكلة","🍽️"],["tienda","حانوت","🏪"],["autobús","طوبيس","🚌"],["tren","تران","🚆"],["coche","طوموبيل","🚗"],["teléfono","تيليفون","📱"],["llave","مفتاح","🔑"],["puerta","باب","🚪"],["cama","فراش","🛏️"],["baño","حمام","🚿"],["cocina","كوزينة","🍳"],["hola","سلام","👋"],["por favor","عافاك","🤲"],["sí","إيه","✅"],["no","لا","❌"],["hoy","اليوم","📅"],["día","نهار","☀️"],["noche","ليل","🌙"],["ropa","حوايج","👕"],["zapatos","صباط","👟"],["papeles","الأوراق","📄"],["policía","بوليس","👮"],["hospital","سبيطار","🏥"],["farmacia","صيدلية","💊"],["niño","طفل","🧒"],["familia","عائلة","👨‍👩‍👧"]];
+N.forEach(function(n){W.push([n[0],n[1]]);E[n[0]]=n[2]});
+var N2=[["rojo","أحمر","🔴"],["azul","أزرق","🔵"],["verde","أخضر","🟢"],["amarillo","أصفر","🟡"],["negro","كحل","⚫"],["blanco","بيض","⚪"],["uno","واحد","1️⃣"],["dos","جوج","2️⃣"],["tres","تلاتة","3️⃣"],["cuatro","ربعة","4️⃣"],["cinco","خمسة","5️⃣"],["perro","كلب","🐕"],["gato","قط","🐈"],["libro","كتاب","📖"],["sol","شمس","🌞"],["lluvia","شتا","🌧️"],["frío","برد","🥶"],["calor","حر","🥵"],["ayuda","مساعدة","🆘"],["agua fría","ما بارد","🧊"]];
+N2.forEach(function(n){W.push([n[0],n[1]]);E[n[0]]=n[2]});
+var S3="sal|الملحة|🧂;azúcar|سكر|🍬;aceite|زيت|🫒;queso|الفرماج|🧀;mantequilla|زبدة|🧈;tomate|طماطم|🍅;patata|بطاطا|🥔;cebolla|بصلة|🧅;plátano|موز|🍌;manzana|تفاحة|🍏;uva|عنب|🍇;limón|حامض|🍋;pescado|حوت|🐟;sopa|شوربة|🍲;helado|جلاس|🍦;miel|عسل|🍯;ensalada|سلطة|🥗;pizza|بيتزا|🍕;bocadillo|ساندويتش|🥪;zumo|عصير|🧃;cabeza|راس|👤;ojo|عين|👁️;boca|فم|👄;mano|يد|✋;pie|رجل|🦶;oreja|ودن|👂;nariz|نيف|👃;diente|سنة|🦷;corazón|قلب|❤️;estómago|معدة|🤢;pelo|شعر|💇;brazo|ذراع|💪;silla|كرسي|🪑;ventana|طاقة|🪟;cuchara|معلقة|🥄;cuchillo|سكين|🔪;televisión|تيلي|📺;ordenador|كمبيوتر|💻;cargador|شارجور|🔌;bolsa|ساك|🛍️;gafas|نظارات|👓;paraguas|مظلة|☂️;jabón|صابون|🧼;tarjeta|كارطة|💳;mapa|خريطة|🗺️;cumpleaños|عيد ميلاد|🎂;ciudad|مدينة|🏙️;pueblo|قرية|🏘️;plaza|ساحة|⛲;escuela|مدرسة|🏫;mezquita|جامع|🕌;banco|بنك|🏦;supermercado|سوبرمارشي|🛒;mercado|سوق|🧺;aeropuerto|مطار|✈️;estación|محطة|🚉;playa|بلاج|🏖️;parque|حديقة|🌳;mar|بحر|🌊;montaña|جبل|⛰️;semana|سيمانة|🗓️;mes|شهر|📆;hora|ساعة|🕐;tarde|العشية|🌇;ayer|البارح|⏪;año|عام|🎆;grande|كبير|🐘;pequeño|صغير|🐜;caliente|سخون|🔥;bonito|زوين|✨;nuevo|جديد|🆕;rápido|سريع|🐇;lento|بطيء|🐢;feliz|فرحان|😊;triste|حزين|😢;cansado|عيان|😴;enfermo|مريض|🤒;hambre|جوع|🤤;sed|عطش|🥤;taxi|طاكسي|🚕;bicicleta|بيشكليطة|🚲;avión|طيارة|🛫;barco|باخرة|🚢;moto|موطو|🏍️;hombre|راجل|👨;mujer|مرا|👩;bebé|بيبي|👶;madre|ماما|🤱;padre|بابا|👨‍👧;abuelo|جد|👴;abuela|جدة|👵;hermano|خو|👬;seis|ستة|6️⃣;siete|سبعة|7️⃣;ocho|تمنية|8️⃣;nueve|تسعة|9️⃣;diez|عشرة|🔟;perdón|سمح لي|🙇;buenos días|صباح الخير|🌄;buenas noches|تصبح على خير|🌃";
+S3.split(";").forEach(function(x){var p=x.split("|");W.push([p[0],p[1]]);E[p[0]]=p[2]});
+var S4="harina|الدقيق|🌾;pimiento|الفلفلة|🫑;fresa|فراولة|🍓;sandía|الدلاح|🍉;melón|الشمام|🍈;cereza|حب الملوك|🍒;pera|الإجاص|🍐;melocotón|الخوخ|🍑;cacahuete|الكاوكاو|🥜;pepino|الخيار|🥒;lechuga|الخس|🥬;maíz|الذرة|🌽;ajo|الثوم|🧄;champiñón|الفطر|🍄;pasta|المعكرونة|🍝;galleta|البسكويت|🍪;chocolate|الشوكولا|🍫;pastel|الحلوى|🍰;desayuno|الفطور|🥐;almuerzo|الغدا|🍛;cena|العشا|🍴;zanahoria|الجزر|🥕;coco|جوز الهند|🥥;aguacate|الأفوكا|🥑;berenjena|الباذنجان|🍆;sofá|الكنبة|🛋️;espejo|المراية|🪞;lámpara|المصباح|💡;escoba|المكنسة|🧹;nevera|الثلاجة|🧊;lavadora|الغسالة|🧺;horno|الفرن|♨️;olla|الطنجرة|🥘;sartén|المقلاة|🍳;botella|القرعة|🧴;vaso|الكاس|🥛;plato|الصحن|🍽️;papel|الورق|📃;ventilador|الفنتيلاطور|🌀;almohada|المخدة|🛌;basura|الزبل|🗑️;jardín|الجنان|🌷;ascensor|المصعد|🛗;escalera|الدرج|🪜;camisa|القميص|👔;pantalón|السروال|👖;vestido|الفستان|👗;abrigo|المعطف|🧥;sombrero|القبعة|🎩;bufanda|الشال|🧣;guantes|القفازات|🧤;calcetines|الجوارب|🧦;bolso|الحقيبة|👜;anillo|الخاتم|💍;collar|القلادة|📿;caballo|الحصان|🐴;vaca|البقرة|🐄;oveja|النعجة|🐑;cabra|الماعز|🐐;pájaro|الطير|🐦;pez|السمكة|🐠;gallina|الدجاجة|🐔;león|الأسد|🦁;camello|الجمل|🐪;mono|القرد|🐒;serpiente|الحنش|🐍;abeja|النحلة|🐝;mosca|الذبانة|🪰;ratón|الفار|🐭;conejo|الأرنب|🐰;árbol|الشجرة|🌲;flor|الوردة|🌸;luna|القمر|🌕;estrella|النجمة|⭐;nube|السحابة|☁️;viento|الريح|💨;nieve|الثلج|⛄;río|الواد|🏞️;fuego|النار|🔥;tormenta|العاصفة|⛈️;arena|الرمل|🏜️;piedra|الحجر|🪨;campo|البادية|🚜;espalda|الظهر|🧍;rodilla|الركبة|🦵;dedo|الصبع|☝️;cuello|العنق|🦒;sangre|الدم|🩸;hueso|العظم|🦴;cerebro|المخ|🧠;lengua|اللسان|👅;barba|اللحية|🧔;dolor|الألم|😣;fiebre|السخانة|🌡️;tos|الكحة|🤧;receta|الوصفة|📝;vacuna|اللقاح|💉;medicina|الدواء|💊;cita|الموعد|📅;contrato|العقد|📑;sueldo|الأجرة|💰;jefe|الباطرون|🕴️;oficina|المكتب|🏢;empresa|الشركة|🏭;vacaciones|العطلة|🏝️;permiso|الرخصة|🪪;pasaporte|الباسبور|🛂;visado|الفيزا|📋;firma|الإمضاء|✍️;sello|الختم|🔖;factura|الفاتورة|🧾;alquiler|الكراء|🏚️;seguro|التأمين|🛡️;cuenta|الحساب|📒;cajero|الصراف|🏧;paquete|الباكيط|📦;carta|الرسالة|✉️;correo|البريد|📬;cola|الطابور|🚶;billete|التذكرة|🎫;maleta|الفاليزة|🧳;viaje|السفر|🧭;frontera|الحدود|🚧;puerto|الميناء|⚓;autopista|الطريق السيار|🛣️;semáforo|الضوء الأحمر|🚦;gasolina|البنزين|⛽;derecha|اليمين|➡️;izquierda|اليسار|⬅️;recto|نيشان|⬆️;cerca|قريب|📍;lejos|بعيد|🔭;aquí|هنا|📌;allí|تما|👉;de nada|ماشي مشكل|🙂;cuánto cuesta|شحال هادا|🏷️;no entiendo|ما فهمتش|🤷;otra vez|عاود|🔁;más despacio|بشوية|🐌;bienvenido|مرحبا|🤗;buen provecho|بالهنا|😋;enhorabuena|مبروك|🎉;suerte|بالتوفيق|🍀;lo siento|آسف|😔;claro|طبعا|👌;vale|واخا|🆗;tal vez|يمكن|🤔;nunca|أبدا|🚫;siempre|دايما|♾️;más|زيد|➕;menos|نقص|➖;todo|كلشي|🌐;nada|والو|🕳️;mucho|بزاف|📈;poco|شوية|🤏;vecino|الجار|🙋;profesor|الأستاذ|📚;estudiante|الطالب|🎓;cocinero|الطباخ|🥣;conductor|السائق|🚘;abogado|المحامي|⚖️;enfermera|الممرضة|🩺;niña|البنت|👧;chico|الولد|👦;tío|العم|👨‍🦱;tía|العمة|👩‍🦱;minuto|دقيقة|⏱️;segundo|ثانية|⏲️;primavera|الربيع|🌼;verano|الصيف|😎;otoño|الخريف|🍂;invierno|الشتا|☃️;naranja|برتقالي|🟠;morado|بنفسجي|🟣;marrón|بني|🟤;gris|رمادي|🌫️;rosa|وردي|💗;alto|طويل|📏;bajo|قصير|🔽;barato|رخيص|🪙;caro|غالي|💎;limpio|نقي|🧽;bueno|مزيان|👍;malo|خايب|👎;fácil|ساهل|🪶;difícil|صعيب|🧗;lleno|عامر|🈵;vacío|خاوي|🈳;abierto|مفتوح|🔓;cerrado|مسدود|🔒;fuerte|قوي|🏋️;joven|شاب|🧑;viejo|قديم|🕰️;cien|مية|💯;mil|ألف|🔢;cero|صفر|0️⃣;mitad|النصف|➗;primero|الأول|🥇";
+S4.split(";").forEach(function(x){var p=x.split("|");W.push([p[0],p[1]]);E[p[0]]=p[2]});
+function sample(P){var a=P.slice().sort(function(){return Math.random()-.5});return a.slice(0,4).map(function(k){return W[k]})}
+function game(pool){var P=Array.isArray(pool)?pool:null;
+ var d=Math.floor(Date.now()/864e5),s=(d*4)%W.length,ws=P?sample(P):[0,1,2,3].map(function(k){return W[(s+k)%W.length]}),r=d%3+1,ord=[0,1,2,3].map(function(k){return (k+r)%4}),sel=null,m=0;
+ t.textContent="لعبة النهار";prog(0,1);
+ v.innerHTML='<h1>'+(P?"تمرين 🎮":"لعبة النهار 🎮")+'</h1><p class="tag">ربط كل كلمة بمعناها. كل نهار كلمات جداد.</p><div class="pairs"><div id="ca"></div><div id="cb"></div></div><div class="fb" id="f"></div><button class="btn" id="h">رجع للدرس</button>';
+ var A=document.getElementById("ca"),B=document.getElementById("cb"),f=document.getElementById("f");
+ ws.forEach(function(w,k){var b=document.createElement("button");b.className="opt";b.dir="ltr";b.innerHTML='<span style="font-size:30px;display:block">'+E[w[0]]+'</span>'+w[0];b.k=k;b.onclick=function(){if(b.disabled)return;if(sel)sel.classList.remove("sel");sel=b;b.classList.add("sel");speak(w[0])};A.appendChild(b)});
+ ord.forEach(function(k){var b=document.createElement("button");b.className="opt";b.textContent=ws[k][1];b.onclick=function(){if(b.disabled||!sel)return;if(sel.k===k){sel.classList.remove("sel");sel.classList.add("ok");b.classList.add("ok");sel.disabled=b.disabled=true;sel=null;m++;f.textContent=m===4?"🎉 كملتي لعبة النهار! رجع غدا.":"✅ مزيان"}else{b.classList.add("bad");setTimeout(function(){b.classList.remove("bad")},500);f.textContent="❌ عاود"}};B.appendChild(b)});
+ document.getElementById("h").onclick=function(){if(P){lib()}else{learn()}};
+}
+var root=document.documentElement,mb=document.getElementById("m");
+function isDark(){var a=root.dataset.theme;return a?a==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+function icon(){mb.textContent=isDark()?"☀️":"🌙";mb.setAttribute("aria-label",isDark()?"وضع النهار":"وضع الليل")}
+mb.onclick=function(){root.dataset.theme=isDark()?"light":"dark";icon();save()};
+var sd=document.getElementById("sd");
+sd.onclick=function(){muted=!muted;sd.textContent=muted?"🔇":"🔊";sd.setAttribute("aria-label",muted?"شغل الصوت":"سد الصوت");if(muted)hush();save()};
+var CATS=[["🍎","الأكل",[[0,3],[12,9],[65,1],[66,20],[166,25]]],["🧍","الجسم والصحة",[[6,1],[86,12],[250,16]]],["🏠","الدار والأشياء",[[3,1],[25,6],[59,1],[98,14],[191,20]]],["👕","الحوايج",[[38,2],[211,11]]],["📍","الأماكن",[[4,1],[21,1],[42,2],[112,14]]],["🚗","النقل والسفر",[[22,3],[145,5],[286,15]]],["💼","الخدمة والأوراق",[[5,1],[40,2],[266,20]]],["🐾","الحيوانات والطبيعة",[[57,2],[60,4],[222,15],[237,13]]],["🎨","الألوان والصفات",[[46,6],[132,13],[339,21]]],["🔢","الأرقام",[[52,5],[158,5],[360,5]]],["👪","الناس",[[8,1],[44,2],[150,8],[322,11]]],["⏰","الوقت",[[9,2],[35,3],[126,6],[333,6]]],["💬","جمل وعبارات",[[11,1],[31,4],[64,1],[163,3],[301,21]]]];
+var ci=-1;
+function ids(){var a=[];if(ci<0){for(var k=0;k<W.length;k++)a.push(k)}else{CATS[ci][2].forEach(function(r){for(var k=0;k<r[1];k++)a.push(r[0]+k)})}return a}
+function lib(n){
+ if(typeof n==="number")ci=n;
+ t.textContent="📚";prog(0,1);
+ var h='<h1>كلماتي 📚</h1><p class="tag">اختار الصنف اللي بغيتي تتعلم</p><div class="chips"><button class="chip'+(ci<0?' on':'')+'" data-c="-1">الكل</button>';
+ CATS.forEach(function(c,k){h+='<button class="chip'+(ci===k?' on':'')+'" data-c="'+k+'">'+c[0]+' '+c[1]+'</button>'});
+ h+='</div><input id="q" class="q" placeholder="قلب على كلمة"><div id="lst"></div><button class="btn" id="pg">🎮 تمرين بهاد الصنف</button><button class="btn alt" id="bk">رجع للدرس</button>';
+ v.innerHTML=h;
+ v.querySelectorAll(".chip").forEach(function(b){b.onclick=function(){lib(+b.dataset.c)}});
+ var q=document.getElementById("q"),box=document.getElementById("lst");
+ function fill(){var s=q.value.trim().toLowerCase(),o="";ids().forEach(function(k){var w=W[k];if(s&&w[0].toLowerCase().indexOf(s)<0&&w[1].indexOf(s)<0)return;o+='<div class="row"><span class="em">'+E[w[0]]+'</span><div class="wd"><div class="es2" dir="ltr">'+w[0]+'</div><div>'+w[1]+'</div></div><button class="mode" data-s="'+k+'">🔊</button></div>'});box.innerHTML=o||'<p class="note">ما لقينا والو</p>'}
+ box.onclick=function(e){var b=e.target.closest("button");if(b&&b.dataset.s)speak(W[+b.dataset.s][0])};
+ q.oninput=fill;fill();
+ document.getElementById("pg").onclick=function(){game(ids())};
+ document.getElementById("bk").onclick=function(){learn()};
+ window.scrollTo(0,0);
+}
+var ABL="A|a|agua|الما|💧;B|be|barco|الباخرة|🚢;C|ce|casa|الدار|🏠;D|de|dedo|الصبع|☝️;E|e|escuela|المدرسة|🏫;F|efe|fruta|الفاكية|🍎;G|ge|gato|القط|🐈;H|hache|hospital|السبيطار|🏥;I|i|iglesia|الكنيسة|⛪;J|jota|jabón|الصابون|🧼;K|ka|kilo|الكيلو|⚖️;L|ele|luna|القمر|🌕;M|eme|mano|اليد|✋;N|ene|nariz|النيف|👃;Ñ|eñe|año|العام|🎆;O|o|ojo|العين|👁️;P|pe|pan|الخبز|🍞;Q|cu|queso|الفرماج|🧀;R|erre|río|الواد|🏞️;S|ese|sol|الشمس|🌞;T|te|taxi|الطاكسي|🚕;U|u|uva|العنب|🍇;V|uve|vaca|البقرة|🐄;W|uve doble|wifi|الواي فاي|📶;X|equis|xilófono|آلة موسيقية|🎼;Y|ye|yo|أنا|🙋;Z|zeta|zapatos|الصباط|👟".split(";").map(function(x){return x.split("|")});
+function abc(sel){
+ sel=typeof sel==="number"?sel:0;var a=ABL[sel];
+ t.textContent="🔤";prog(0,1);
+ var h='<h1 style="font-size:18px;margin:0 0 8px">الحروف بالإسبانية 🔤</h1><div class="card cc"><div class="lt">'+a[0]+a[0].toLowerCase()+'</div><div class="mid"><span class="em2">'+a[4]+'</span><b dir="ltr">'+a[2]+'</b><span>'+a[3]+'</span><i>'+a[1]+'</i></div><div class="bt"><button class="say" id="sl">🔊 الحرف</button><button class="say" id="sw">🔊 الكلمة</button></div></div><div class="abc">';
+ ABL.forEach(function(x,k){h+='<button class="tile'+(k===sel?' on':'')+'" data-k="'+k+'">'+x[0]+'</button>'});
+ h+='</div><button class="btn alt" id="bk2">رجع للدرس</button>';
+ v.innerHTML=h;
+ document.getElementById("sl").onclick=function(){speak(a[1])};
+ document.getElementById("sw").onclick=function(){speak(a[2])};
+ v.querySelectorAll(".tile").forEach(function(b){b.onclick=function(){abc(+b.dataset.k);speak(ABL[+b.dataset.k][1])}});
+ document.getElementById("bk2").onclick=function(){learn()};
+}
+document.getElementById("ab").onclick=function(){abc(0)};
+document.getElementById("lb").onclick=function(){lib(-1)};
+var cur=0,ln="عند الطبيب";
+var LS=[{n:"عند الطبيب",L:L,Q:Q,I:IC,tip:"Me duele aquí."},
+{n:"فالسوق",tip:"¿Cuánto cuesta?",I:["🏷️","💎","🪙","⚖️","💳"],L:[
+{es:"¿Cuánto cuesta?",pr:"kwanto kwesta",ar:"شحال هادا؟"},
+{es:"Es muy caro.",pr:"es mwi karo",ar:"غالي بزاف."},
+{es:"¿Tiene algo más barato?",pr:"tyene algo mas barato",ar:"واش عندك شي حاجة أرخص؟"},
+{es:"Quiero un kilo, por favor.",pr:"kyero un kilo, por fabor",ar:"باغي كيلو، عافاك."},
+{es:"¿Puedo pagar con tarjeta?",pr:"pwedo pagar kon tarjeta",ar:"واش نقدر نخلص بالكارطة؟"}],
+Q:[{es:"Es muy caro.",o:["غالي بزاف.","رخيص بزاف.","عافاك."],a:0},
+{es:"¿Puedo pagar con tarjeta?",o:["شحال هادا؟","واش نقدر نخلص بالكارطة؟","باغي كيلو."],a:1},
+{es:"Quiero un kilo, por favor.",o:["غالي بزاف.","واش عندك شي حاجة أرخص؟","باغي كيلو، عافاك."],a:2}]},
+{n:"فالإدارة",tip:"Quiero pedir cita previa.",I:["📅","📄","📋","🔁","⏳"],L:[
+{es:"Quiero pedir cita previa.",pr:"kyero pedir thita previa",ar:"باغي ناخد موعد مسبق."},
+{es:"Aquí están mis papeles.",pr:"aki estan mis papeles",ar:"هادي الأوراق ديالي."},
+{es:"¿Qué documentos necesito?",pr:"ke dokumentos nethesito",ar:"شنو هي الوثائق اللي خاصني؟"},
+{es:"No entiendo. ¿Puede repetir?",pr:"no entyendo, pwede repetir",ar:"ما فهمتش. واش ممكن تعاود؟"},
+{es:"¿Cuándo estará listo?",pr:"kwando estara listo",ar:"إمتى غادي يكون واجد؟"}],
+Q:[{es:"¿Qué documentos necesito?",o:["هادي الأوراق ديالي.","شنو هي الوثائق اللي خاصني؟","ما فهمتش."],a:1},
+{es:"Quiero pedir cita previa.",o:["واش ممكن تعاود؟","باغي ناخد موعد مسبق.","إمتى غادي يكون واجد؟"],a:1},
+{es:"No entiendo. ¿Puede repetir?",o:["ما فهمتش. واش ممكن تعاود؟","شكرا بزاف.","هادي الأوراق ديالي."],a:0}]}];
+if(S.theme)root.dataset.theme=S.theme;
+if(S.muted){muted=true;sd.textContent="🔇";sd.setAttribute("aria-label","شغل الصوت")}
+if(LS[S.cur]){cur=S.cur;L=LS[cur].L;Q=LS[cur].Q;IC=LS[cur].I;ln=LS[cur].n;if(S.i>0&&S.i<L.length)i=S.i}
+icon();
+learn();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+</script>
+</body>
+</html>
