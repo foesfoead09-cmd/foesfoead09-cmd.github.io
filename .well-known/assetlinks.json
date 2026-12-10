@@ -1,8 +1,8 @@
 [{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.foesfoead09_cmd.twa",
-    "sha256_cert_fingerprints": ["BC:59:91:A8:C0:C9:F7:DA:F5:08:57:C1:27:F3:42:97:20:81:6C:25:85:B3:89:E9:94:AE:C9:8E:88:BD:9F:C5"]
-  }
-}]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.foesfoead09_cmd.twa",
+        "sha256_cert_fingerprints": ["1F:BC:77:DF:C4:17:DB:81:93:63:92:6B:99:B5:29:57:18:34:24:60:2A:A2:80:0C:EB:BE:F9:67:FB:46:B5:89"]
+      }
+    }]
